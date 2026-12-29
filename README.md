@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Asma Ameur 👋</h1>
+<h1 align="center">Hi, I'm Asma Ameur</h1>
 
 <p align="center">
   <strong>Web developer and master's student in Web and Multimedia Services</strong><br>
@@ -46,8 +46,8 @@
 
 ## Education and certifications
 
-- 🎓 **Professional master's in Web and Multimedia Services (SWM)**, ISITCom Hammam Sousse, in progress
-- 🎓 **Bachelor's in Computer Science, Multimedia**, ISITCom Hammam Sousse, 2026
-- 📜 NVIDIA Deep Learning (2025), DataCamp Image Processing in Python (2025), DataCamp Intermediate Python (2024)
+- **Professional master's in Web and Multimedia Services (SWM)**, ISITCom Hammam Sousse, in progress
+- **Bachelor's in Computer Science, Multimedia**, ISITCom Hammam Sousse, 2026
+- NVIDIA Deep Learning (2025), DataCamp Image Processing in Python (2025), DataCamp Intermediate Python (2024)
 
 I speak Arabic, French and English, and some Spanish.
