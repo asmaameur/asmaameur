@@ -1,105 +1,53 @@
-# Asma Ameur — Portfolio & Projects
+<h1 align="center">Hi, I'm Asma Ameur 👋</h1>
 
-**Computer Science student (Multimedia)** • ISITCom Hammam Sousse  
-Looking for a PFE internship 2025–2026. Focus: mobile apps, simple UI/UX, and practical web projects.
+<p align="center">
+  <strong>Web developer and master's student in Web and Multimedia Services</strong><br>
+  I build complete web applications, from the database to the design, and I'm exploring machine learning.
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/asma-ameur-2a61612b2"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-183D32?style=for-the-badge"></a>
+  <a href="mailto:asmaameur80@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-183D32?style=for-the-badge"></a>
+  <a href="https://modelia.streamlit.app/"><img alt="Try Modelia" src="https://img.shields.io/badge/Try_Modelia-C5A46D?style=for-the-badge"></a>
+</p>
 
-## 📌 About me
-I’m Asma Ameur, a 3rd-year CS student (Multimedia). I enjoy building clean, user-focused apps and learning new technologies.
+## Featured projects
 
-**Contact:** asmaameur80@gmail.com 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/asmaameur/booktracker"><img alt="The BookTracker catalogue" src="assets/booktracker.png"></a>
+      <h3><a href="https://github.com/asmaameur/booktracker">BookTracker</a></h3>
+      <p>A digital library: read books in the browser, keep your page, bookmarks and notes, and get personal recommendations. Readers can also request books or upload their own.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/asmaameur/modelia"><img alt="The Modelia home page" src="assets/modelia.png"></a>
+      <h3><a href="https://github.com/asmaameur/modelia">Modelia</a></h3>
+      <p>A machine learning platform that needs no code: upload a table of data, train and compare models, understand their predictions and use the best one. <a href="https://modelia.streamlit.app/">Live demo</a></p>
+      <p><code>Python</code> <code>Streamlit</code> <code>scikit-learn</code> <code>SHAP</code></p>
+    </td>
+  </tr>
+</table>
 
----
-### 🛠 Tech Stack
+### Earlier projects
 
-**Languages:**  
-Python • Java • C • PHP • JavaScript • HTML • CSS
+- **BeeWise**: an e-learning platform where teachers publish courses and students follow their progress. *PHP, MySQL, JavaScript*
+- **Aura**: a prototype that supports people with Alzheimer's and their caregivers, made for the Digital Health Challenge hackathon. *PHP, MySQL, JavaScript*
+- **Budget Manager**: a desktop app to track income and spending against a daily and monthly budget. *Java, Swing, MySQL*
 
-**Frameworks & Technologies:**  
-Java EE • Spring Boot • JSP/Servlets • Flutter (learning) 
+## Skills
 
-**Databases:**  
-MySQL • phpMyAdmin
+- **Languages:** JavaScript, Python, Java, PHP, C, SQL, HTML, CSS
+- **Web:** React, Node.js, Express, Spring, Java EE
+- **Data and machine learning:** scikit-learn, Streamlit
+- **Databases:** PostgreSQL, MySQL
+- **Design:** user interfaces, logos and visual identity
 
-**Tools & IDEs:**  
-VS Code • IntelliJ IDEA • Eclipse • Android Studio • XAMPP
+## Education and certifications
 
----
+- 🎓 **Professional master's in Web and Multimedia Services (SWM)**, ISITCom Hammam Sousse, in progress
+- 🎓 **Bachelor's in Computer Science, Multimedia**, ISITCom Hammam Sousse, 2026
+- 📜 NVIDIA Deep Learning (2025), DataCamp Image Processing in Python (2025), DataCamp Intermediate Python (2024)
 
-## 🚀 Projects
-
-## 📘 BeeWise – E-Learning Platform
-
-BeeWise est une plateforme e-learning où des enseignants certifiés peuvent publier leurs cours et où les étudiants peuvent apprendre à leur rythme tout en suivant leur progression.
-
-### ✨ Fonctionnalités
-- Espace enseignants : ajout, gestion et publication de cours.
-- Espace étudiants : accès aux cours selon catégories.
-- Système de suivi de progression (cours commencés, en cours, terminés).
-- Interface intuitive pour faciliter la navigation.
-
-### 🛠 Technologies utilisées
-HTML • CSS • JavaScript • PHP • MySQL
-
----
-
-## 💰 Budget Manager App – Application de Gestion Budgétaire (Java)
-
-Application de bureau permettant aux utilisateurs de gérer facilement leurs dépenses et revenus tout en calculant automatiquement leur budget quotidien et mensuel.
-
-### ✨ Fonctionnalités
-- Ajout et gestion des dépenses et revenus.
-- Calcul automatique du budget journalier et mensuel.
-- Détection si le budget prévu est dépassé.
-- Prise en compte du salaire mensuel et des revenus supplémentaires.
-- Interface Swing simple et fonctionnelle.
-- Stockage des données avec MySQL.
-
-### 🛠 Technologies utilisées
-Java • Swing • JDBC • MySQL
-
----
-
-## 🧠 Alzheimer Support App – Digital Health Challenge (Prototype)
-
-Application mobile conçue pour aider les personnes atteintes d’Alzheimer à mieux gérer leur quotidien, à stimuler leurs capacités cognitives et à permettre aux aidants de suivre leur état et leurs habitudes.  
-Le projet a été développé dans le cadre du **Digital Health Challenge**.
-
-### ✨ Fonctionnalités
-- 📅 Rappel des tâches quotidiennes pour aider les utilisateurs à se repérer.
-- 🧩 Exercices de stimulation cognitive (mémoire, attention, logique).
-- 🧑‍⚕️ Espace aidant pour suivre l’évolution et la régularité des activités.
-- 🤖 Chatbot en dialecte tunisien pour accompagner, rassurer et discuter avec les utilisateurs.
-- 🔄 Interface simple, accessible et pensée pour les personnes âgées.
-- *(Projet toujours en cours de développement)*
-
-### 🛠 Technologies utilisées
-HTML • CSS • JavaScript • PHP • MySQL  
-
----
-
-
-
-## ♟️ Notes
-- This repo is my personal portfolio .  
-
----
-
-Thank you for visiting — feel free to contact me for collaboration or PFE opportunities.
-
-
-<!--
-**asmaameur/asmaameur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I speak Arabic, French and English, and some Spanish.
